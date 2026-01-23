@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Abdullah Javaid | Laravel Systems Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="selection:bg-emerald-500/20 selection:text-emerald-900">
+  
+  <!-- Preloader -->
+  <div id="preloader">
+    <div class="loader-ring"></div>
+  </div>
+
+  <!-- Navbar -->
+  <nav id="navbar" class="fixed top-0 left-0 w-full z-[100] transition-all duration-500 bg-transparent py-8">
+    <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
+      <a href="#home" class="nav-link-home text-xl font-bold tracking-tight flex items-center gap-2 group transition-all active:scale-95 text-white">
+        <div class="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-white text-xs font-black">AJ</div>
+        <span class="group-hover:text-emerald-500 transition-colors uppercase tracking-widest text-sm font-black">
+          Abdullah <span class="text-emerald-500">Javaid</span>
+        </span>
+      </a>
+      
+      <div class="hidden md:flex items-center space-x-1">
+        <a href="#home" class="nav-item px-5 py-2 text-[11px] uppercase tracking-[0.2em] font-bold transition-all rounded-full text-slate-300 hover:text-white hover:bg-white/10">Home</a>
+        <a href="#about" class="nav-item px-5 py-2 text-[11px] uppercase tracking-[0.2em] font-bold transition-all rounded-full text-slate-300 hover:text-white hover:bg-white/10">About</a>
+        <a href="#experience" class="nav-item px-5 py-2 text-[11px] uppercase tracking-[0.2em] font-bold transition-all rounded-full text-slate-300 hover:text-white hover:bg-white/10">Experience</a>
+        <a href="#skills" class="nav-item px-5 py-2 text-[11px] uppercase tracking-[0.2em] font-bold transition-all rounded-full text-slate-300 hover:text-white hover:bg-white/10">Skills</a>
+        <a href="#contact" class="nav-item px-5 py-2 text-[11px] uppercase tracking-[0.2em] font-bold transition-all rounded-full text-slate-300 hover:text-white hover:bg-white/10">Contact</a>
+      </div>
+
+      <!-- Hamburger Trigger -->
+      <button id="menu-open-btn" aria-label="Open Menu" class="md:hidden p-2 transition-all text-white">
+        <div class="w-6 h-5 flex flex-col justify-between items-end">
+          <span class="h-0.5 bg-current w-6"></span>
+          <span class="h-0.5 bg-current w-4"></span>
+          <span class="h-0.5 bg-current w-5"></span>
+        </div>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu" class="fixed inset-0 z-[105] bg-[#020617] transition-all duration-700 ease-[cubic-bezier(0.8,0,0.2,1)] -translate-y-full">
+    
+    <!-- Close Button Header Area -->
+    <div class="absolute top-0 left-0 w-full py-8 px-6 flex justify-between items-center z-[110]">
+      <div class="text-xl font-bold tracking-tight flex items-center gap-2 text-white opacity-50">
+        <div class="w-8 h-8 rounded-lg bg-emerald-500 flex items-center justify-center text-white text-xs font-black">AJ</div>
+      </div>
+      
+      <button id="menu-close-btn" aria-label="Close Menu" class="w-12 h-12 rounded-full bg-white/5 border border-white/10 flex items-center justify-center text-white hover:bg-white/20 hover:scale-110 active:scale-95 transition-all duration-300">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2.5" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- Background Elements -->
+    <div class="absolute inset-0 grid-overlay opacity-20"></div>
+    <div class="absolute top-1/4 -left-20 w-[300px] h-[300px] bg-emerald-500/10 rounded-full blur-[80px] pointer-events-none"></div>
+    
+    <div class="h-full flex flex-col justify-center px-10 relative z-10">
+      <div class="space-y-6">
+        <span class="text-emerald-500 font-black tracking-[0.4em] text-[10px] uppercase mb-4 block animate-pulse">Navigation</span>
+        
+        <a href="#home" class="mobile-nav-link block text-5xl font-bold tracking-tighter text-white transition-all transform hover:text-emerald-500 translate-y-10 opacity-0" style="transition-delay: 0ms;">Home</a>
+        <a href="#about" class="mobile-nav-link block text-5xl font-bold tracking-tighter text-white transition-all transform hover:text-emerald-500 translate-y-10 opacity-0" style="transition-delay: 100ms;">About</a>
+        <a href="#experience" class="mobile-nav-link block text-5xl font-bold tracking-tighter text-white transition-all transform hover:text-emerald-500 translate-y-10 opacity-0" style="transition-delay: 200ms;">Experience</a>
+        <a href="#skills" class="mobile-nav-link block text-5xl font-bold tracking-tighter text-white transition-all transform hover:text-emerald-500 translate-y-10 opacity-0" style="transition-delay: 300ms;">Skills</a>
+        <a href="#contact" class="mobile-nav-link block text-5xl font-bold tracking-tighter text-white transition-all transform hover:text-emerald-500 translate-y-10 opacity-0" style="transition-delay: 400ms;">Contact</a>
+      </div>
+      
+      <div id="mobile-menu-footer" class="mt-20 flex flex-col gap-6 transition-all duration-1000 delay-500 translate-y-10 opacity-0">
+         <div>
+            <p class="text-[10px] font-black text-slate-500 uppercase tracking-widest mb-2">Connect</p>
+            <div class="flex gap-6">
+              <a href="https://www.linkedin.com/in/abdullah-javaid-421244169/" target="_blank" rel="noopener noreferrer" class="text-sm font-bold text-white hover:text-emerald-500 transition-colors">LinkedIn</a>
+              <a href="mailto:abdullahjavaid315@gmail.com" class="text-sm font-bold text-white hover:text-emerald-500 transition-colors">Email</a>
+            </div>
+         </div>
+         <div class="pt-6 border-t border-white/10">
+            <p class="text-[10px] font-bold text-slate-600 uppercase tracking-[0.2em]">Based in Lahore, PK</p>
+         </div>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-screen flex items-center bg-[#020617] text-white overflow-hidden">
+      <div class="absolute inset-0 grid-overlay"></div>
+      
+      <!-- Refined Ambient Glows -->
+      <div class="absolute top-1/4 -left-20 w-[500px] h-[500px] bg-emerald-500/10 rounded-full blur-[120px] pointer-events-none"></div>
+      <div class="absolute bottom-1/4 -right-20 w-[400px] h-[400px] bg-indigo-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+      
+      <div class="max-w-7xl mx-auto px-6 relative z-10 w-full pt-20">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+          
+          <div class="reveal">
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 mb-8">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
+              <span class="text-[10px] font-black uppercase tracking-[0.2em] text-emerald-400">Available for new projects</span>
+            </div>
+            
+            <h1 class="text-6xl sm:text-7xl lg:text-8xl font-bold mb-8 leading-[0.9] tracking-tighter">
+              Laravel <br />
+              <span class="text-emerald-500 italic">Developer.</span>
+            </h1>
+            
+            <p class="text-lg md:text-xl text-slate-400 mb-12 max-w-lg leading-relaxed font-light">
+              I build reliable web applications and custom software solutions. Focused on clean code and practical development using the Laravel framework.
+            </p>
+            
+            <div class="flex flex-wrap gap-5">
+              <button onclick="document.getElementById('experience').scrollIntoView({ behavior: 'smooth' })" class="px-10 py-5 bg-emerald-500 hover:bg-emerald-600 text-white rounded-2xl font-bold transition-all shadow-[0_15px_30px_-5px_rgba(16,185,129,0.3)] active:scale-95 uppercase tracking-widest text-[11px]">
+                View Experience
+              </button>
+              <button onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })" class="px-10 py-5 bg-white/5 border border-white/10 hover:bg-white/10 rounded-2xl font-bold transition-all backdrop-blur-sm active:scale-95 uppercase tracking-widest text-[11px]">
+                Contact Me
+              </button>
+            </div>
+          </div>
+
+          <div class="relative reveal" style="transition-delay: 200ms;">
+            <div class="relative group max-w-[400px] mx-auto lg:ml-auto">
+              <div class="absolute -inset-8 border border-white/5 rounded-[40px] rotate-6 group-hover:rotate-0 transition-transform duration-700"></div>
+              <div class="absolute -inset-4 border border-emerald-500/20 rounded-[40px] -rotate-3 group-hover:rotate-0 transition-transform duration-700"></div>
+              
+              <div class="relative aspect-[4/5] bg-slate-900 rounded-[32px] overflow-hidden shadow-2xl border border-white/10">
+                <img src="https://lh3.googleusercontent.com/d/1iu-yD7t5EyBWMZU1znKU6cU1L5ByNtSc" alt="Abdullah Javaid" class="w-full h-full object-cover grayscale-[20%] group-hover:grayscale-0 transition-all duration-1000 group-hover:scale-105" />
+                <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent opacity-80"></div>
+                
+                <div class="absolute bottom-8 left-8 right-8 p-6 bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl">
+                  <p class="text-[10px] font-black uppercase tracking-[0.3em] text-emerald-400 mb-1">Status</p>
+                  <p class="text-sm font-medium text-slate-300">Working on Web Solutions</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-32 bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-12 gap-16">
+          
+          <div class="lg:col-span-7 reveal">
+            <span class="text-emerald-600 font-black tracking-[0.4em] text-[10px] uppercase mb-6 block">01 — Profile</span>
+            <h2 class="text-5xl font-bold text-slate-900 mb-10 tracking-tight leading-tight">
+              Focusing on clean code <br />and efficient solutions.
+            </h2>
+            <div class="grid md:grid-cols-2 gap-10">
+              <div class="space-y-6">
+                <p class="text-slate-500 leading-relaxed font-medium">
+                  I am a web developer specializing in Laravel. I enjoy building applications that are easy to maintain and help solve everyday business problems effectively.
+                </p>
+                <div class="pt-4">
+                  <div class="flex items-center gap-4 text-slate-900 font-bold">
+                    <span class="text-4xl">2+</span>
+                    <span class="text-xs uppercase tracking-widest leading-none text-slate-400">Years of <br />Experience</span>
+                  </div>
+                </div>
+              </div>
+              <div class="space-y-6">
+                 <p class="text-slate-500 leading-relaxed font-medium">
+                  Based in Lahore, I work on both backend logic and frontend implementation. I believe in writing straightforward, functional code that meets project requirements and user needs.
+                </p>
+                <div class="flex gap-4">
+                  <div class="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center border border-slate-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Laravel.svg" class="w-6 h-6 opacity-40 grayscale" alt="Laravel" />
+                  </div>
+                  <div class="w-12 h-12 rounded-xl bg-slate-50 flex items-center justify-center border border-slate-100">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/2/27/PHP-logo.svg" class="w-8 h-8 opacity-40 grayscale" alt="PHP" />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="lg:col-span-5 reveal" style="transition-delay: 200ms;">
+            <div class="bg-slate-50 p-10 rounded-[2rem] border border-slate-200/60 sticky top-32">
+              <h3 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] mb-12 flex items-center gap-4">
+                Education
+                <div class="flex-grow h-px bg-slate-200"></div>
+              </h3>
+              <div class="space-y-12">
+                <div class="relative pl-10 group">
+                  <div class="absolute left-0 top-1.5 w-4 h-4 rounded-full border-2 border-slate-200 group-hover:border-emerald-500 transition-colors bg-white"></div>
+                  <div class="text-[10px] font-black text-emerald-600 uppercase tracking-widest mb-1">2016 - 2020</div>
+                  <h4 class="font-bold text-slate-900 text-lg leading-tight mb-1">Bachelor in IT</h4>
+                  <p class="text-slate-400 text-sm font-medium">University of Sargodha</p>
+                </div>
+                <div class="relative pl-10 group">
+                  <div class="absolute left-0 top-1.5 w-4 h-4 rounded-full border-2 border-slate-200 group-hover:border-emerald-500 transition-colors bg-white"></div>
+                  <div class="text-[10px] font-black text-emerald-600 uppercase tracking-widest mb-1">2013 - 2015</div>
+                  <h4 class="font-bold text-slate-900 text-lg leading-tight mb-1">Intermediate</h4>
+                  <p class="text-slate-400 text-sm font-medium">Hira College Sargodha</p>
+                </div>
+              </div>
+              <div class="mt-12 pt-10 border-t border-slate-200">
+                <p class="text-[11px] font-bold text-slate-400 uppercase tracking-[0.1em]">Current Location</p>
+                <p class="text-slate-900 font-bold mt-1">Lahore, Punjab, PK</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-32 bg-slate-50">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-3xl mb-24 reveal">
+          <span class="text-emerald-600 font-black tracking-[0.4em] text-[10px] uppercase mb-6 block">02 — Work Experience</span>
+          <h2 class="text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+            Recent professional <br />history and projects.
+          </h2>
+        </div>
+        
+        <div class="grid gap-6">
+          <!-- Job 1 -->
+          <div style="transition-delay: 0ms;" class="reveal group bg-white p-10 md:p-14 rounded-[2.5rem] border border-slate-200/60 hover:border-emerald-500/30 transition-all duration-500 shadow-[0_4px_30px_-10px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.08)]">
+            <div class="flex flex-col md:flex-row md:items-start gap-10">
+              <div class="md:w-1/3">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-slate-50 border border-slate-100 text-[10px] font-black text-slate-400 uppercase tracking-widest mb-6">Oct 2024 — Present</div>
+                <h3 class="text-3xl font-bold text-slate-900 mb-2 group-hover:text-emerald-500 transition-colors tracking-tight">Web Developer</h3>
+                <p class="text-slate-500 font-bold flex items-center gap-3">
+                  Itechleadz
+                  <span class="w-1 h-1 rounded-full bg-slate-200"></span>
+                  <span class="text-slate-400 font-medium">Lahore</span>
+                </p>
+              </div>
+              <div class="md:w-2/3">
+                <ul class="grid sm:grid-cols-1 gap-4">
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Working on a health management system built with Laravel.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Developing business solutions within the Zoho ecosystem, including CRM, Desk, Flow, and Creator.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Implementing custom automation and workflows using Deluge scripting.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Collaborating on system integrations to improve operational efficiency.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+          <!-- Job 2 -->
+          <div style="transition-delay: 100ms;" class="reveal group bg-white p-10 md:p-14 rounded-[2.5rem] border border-slate-200/60 hover:border-emerald-500/30 transition-all duration-500 shadow-[0_4px_30px_-10px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.08)]">
+            <div class="flex flex-col md:flex-row md:items-start gap-10">
+              <div class="md:w-1/3">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-slate-50 border border-slate-100 text-[10px] font-black text-slate-400 uppercase tracking-widest mb-6">Jan 2024 — July 2024</div>
+                <h3 class="text-3xl font-bold text-slate-900 mb-2 group-hover:text-emerald-500 transition-colors tracking-tight">Full Stack Web Developer</h3>
+                <p class="text-slate-500 font-bold flex items-center gap-3">
+                  United Vision
+                  <span class="w-1 h-1 rounded-full bg-slate-200"></span>
+                  <span class="text-slate-400 font-medium">Lahore</span>
+                </p>
+              </div>
+              <div class="md:w-2/3">
+                <ul class="grid sm:grid-cols-1 gap-4">
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Developed a school management system with user roles and access control.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Created automated payroll features using Laravel's queue system.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Integrated payment gateways for various client projects.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Built administrative dashboards for data reporting.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <!-- Job 3 -->
+          <div style="transition-delay: 200ms;" class="reveal group bg-white p-10 md:p-14 rounded-[2.5rem] border border-slate-200/60 hover:border-emerald-500/30 transition-all duration-500 shadow-[0_4px_30px_-10px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.08)]">
+            <div class="flex flex-col md:flex-row md:items-start gap-10">
+              <div class="md:w-1/3">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-slate-50 border border-slate-100 text-[10px] font-black text-slate-400 uppercase tracking-widest mb-6">Aug 2022 — Dec 2023</div>
+                <h3 class="text-3xl font-bold text-slate-900 mb-2 group-hover:text-emerald-500 transition-colors tracking-tight">Web Developer</h3>
+                <p class="text-slate-500 font-bold flex items-center gap-3">
+                  Canva Solutions
+                  <span class="w-1 h-1 rounded-full bg-slate-200"></span>
+                  <span class="text-slate-400 font-medium">Sargodha</span>
+                </p>
+              </div>
+              <div class="md:w-2/3">
+                <ul class="grid sm:grid-cols-1 gap-4">
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Improved database performance by optimizing queries and indexing.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Maintained and updated Laravel applications for modern standards.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Integrated third-party APIs for extended website functionality.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+          
+           <!-- Job 4 -->
+          <div style="transition-delay: 300ms;" class="reveal group bg-white p-10 md:p-14 rounded-[2.5rem] border border-slate-200/60 hover:border-emerald-500/30 transition-all duration-500 shadow-[0_4px_30px_-10px_rgba(0,0,0,0.02)] hover:shadow-[0_20px_50px_-20px_rgba(0,0,0,0.08)]">
+            <div class="flex flex-col md:flex-row md:items-start gap-10">
+              <div class="md:w-1/3">
+                <div class="inline-block px-4 py-1.5 rounded-full bg-slate-50 border border-slate-100 text-[10px] font-black text-slate-400 uppercase tracking-widest mb-6">Jan 2022 — July 2022</div>
+                <h3 class="text-3xl font-bold text-slate-900 mb-2 group-hover:text-emerald-500 transition-colors tracking-tight">Intern Web Developer</h3>
+                <p class="text-slate-500 font-bold flex items-center gap-3">
+                  VTechnocrat
+                  <span class="w-1 h-1 rounded-full bg-slate-200"></span>
+                  <span class="text-slate-400 font-medium">Sargodha</span>
+                </p>
+              </div>
+              <div class="md:w-2/3">
+                <ul class="grid sm:grid-cols-1 gap-4">
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Assisted in the development and deployment of web projects.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Worked with Laravel Blade templates and routing logic.</p>
+                  </li>
+                  <li class="flex items-start gap-5 group/item">
+                    <div class="mt-1.5 w-1.5 h-1.5 rounded-full bg-slate-200 group-hover/item:bg-emerald-500 transition-colors flex-shrink-0"></div>
+                    <p class="text-slate-500 leading-relaxed font-medium group-hover/item:text-slate-800 transition-colors">Developed responsive layouts for various websites.</p>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-32 bg-white relative">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="max-w-3xl mb-24 reveal">
+          <span class="text-emerald-600 font-black tracking-[0.4em] text-[10px] uppercase mb-6 block">03 — Skills</span>
+          <h2 class="text-5xl font-bold text-slate-900 tracking-tight leading-tight">
+            Tools and technologies <br />I work with daily.
+          </h2>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <!-- Backend -->
+          <div style="transition-delay: 0ms;" class="reveal p-12 rounded-[2.5rem] bg-slate-50 border border-slate-200/60 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/50 transition-all duration-500 group">
+            <h3 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] mb-12 flex items-center gap-4">
+              Backend Development
+              <div class="flex-grow h-px bg-slate-200"></div>
+            </h3>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Laravel</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">PHP</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">MySQL</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">REST APIs</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Database Optimization</span>
+            </div>
+          </div>
+          
+          <!-- Ecosystem -->
+          <div style="transition-delay: 150ms;" class="reveal p-12 rounded-[2.5rem] bg-slate-50 border border-slate-200/60 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/50 transition-all duration-500 group">
+            <h3 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] mb-12 flex items-center gap-4">
+              Ecosystem Tools
+              <div class="flex-grow h-px bg-slate-200"></div>
+            </h3>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Zoho CRM</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Zoho Creator</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Zoho Desk</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Zoho Flow</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Deluge Scripting</span>
+            </div>
+          </div>
+
+          <!-- Web Solutions -->
+          <div style="transition-delay: 300ms;" class="reveal p-12 rounded-[2.5rem] bg-slate-50 border border-slate-200/60 hover:bg-white hover:shadow-2xl hover:shadow-slate-200/50 transition-all duration-500 group">
+            <h3 class="text-[10px] font-black text-slate-400 uppercase tracking-[0.3em] mb-12 flex items-center gap-4">
+              Web Solutions
+              <div class="flex-grow h-px bg-slate-200"></div>
+            </h3>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Payment Gateways</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Payroll Systems</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Dashboard Development</span>
+              <span class="px-5 py-3 bg-white border border-slate-200/80 rounded-2xl text-slate-600 text-[12px] font-bold group-hover:border-emerald-500/20 group-hover:text-slate-900 transition-all cursor-default">Responsive Design</span>
+            </div>
+          </div>
+        </div>
+        
+        <div class="mt-24 reveal bg-[#020617] rounded-[3rem] p-12 md:p-20 text-white relative overflow-hidden group">
+          <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-emerald-500/10 rounded-full blur-3xl group-hover:bg-emerald-500/20 transition-all duration-700"></div>
+          
+          <div class="relative z-10 flex flex-col md:flex-row items-center justify-between gap-12 text-center md:text-left">
+            <div>
+              <h4 class="text-3xl font-bold tracking-tight mb-4">Development Approach</h4>
+              <p class="text-slate-400 max-w-md font-light">
+                I focus on writing clean, readable code and following industry best practices to ensure that applications are secure and easy to update.
+              </p>
+            </div>
+            <div class="flex gap-16">
+              <div>
+                <p class="text-5xl font-bold text-emerald-500 mb-1">PHP</p>
+                <p class="text-[10px] uppercase tracking-widest font-black text-slate-500">Core Skill</p>
+              </div>
+              <div>
+                <p class="text-5xl font-bold text-emerald-500 mb-1">MVC</p>
+                <p class="text-[10px] uppercase tracking-widest font-black text-slate-500">Architecture</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-slate-50 py-32 overflow-hidden">
+      <div class="max-w-7xl mx-auto px-6">
+        <div class="grid lg:grid-cols-2 gap-24 items-start">
+          
+          <div class="reveal">
+            <span class="text-emerald-600 font-black tracking-[0.4em] text-[10px] uppercase mb-6 block">04 — Get in touch</span>
+            <h2 class="text-5xl font-bold text-slate-900 mb-8 tracking-tight leading-tight">
+              Let's talk about <br />your next project.
+            </h2>
+            <p class="text-slate-500 mb-16 text-lg leading-relaxed max-w-md font-medium">
+              I'm available for full-stack development roles and interesting project collaborations.
+            </p>
+
+            <div class="space-y-10">
+              <div class="group">
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Phone</p>
+                <a href="tel:03045343985" class="text-2xl font-bold text-slate-900 hover:text-emerald-500 transition-colors">0304 5343985</a>
+              </div>
+              <div class="group">
+                <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest mb-2">Email</p>
+                <a href="mailto:abdullahjavaid315@gmail.com" class="text-2xl font-bold text-slate-900 hover:text-emerald-500 transition-colors">abdullahjavaid315@gmail.com</a>
+              </div>
+              <div class="flex gap-6 pt-6">
+                <a href="https://www.linkedin.com/in/abdullah-javaid-421244169/" target="_blank" rel="noopener noreferrer" class="w-12 h-12 rounded-xl bg-white border border-slate-200 flex items-center justify-center hover:border-emerald-500 hover:bg-emerald-50 transition-all">
+                  <svg class="w-5 h-5 text-slate-600" fill="currentColor" viewBox="0 0 24 24"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                </a>
+                <div class="w-px h-12 bg-slate-200"></div>
+                <div class="flex flex-col justify-center">
+                  <p class="text-[10px] font-black text-slate-400 uppercase tracking-widest">Location</p>
+                  <p class="text-xs font-bold text-slate-900">Lahore, PK</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          
+          <div class="reveal bg-white rounded-[2.5rem] p-10 md:p-14 shadow-2xl shadow-slate-200/50 border border-slate-200/60" style="transition-delay: 200ms;">
+            
+            <div id="form-success" class="hidden text-center py-20 animate-in fade-in zoom-in duration-500">
+              <div class="w-20 h-20 bg-emerald-500 rounded-2xl flex items-center justify-center mx-auto mb-8 rotate-12 shadow-lg shadow-emerald-500/30">
+                <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth="3" d="M5 13l4 4L19 7" /></svg>
+              </div>
+              <h3 class="text-3xl font-bold text-slate-900 mb-3">Message Sent</h3>
+              <p class="text-slate-500 font-medium mb-4">Thanks for reaching out! I'll get back to you soon.</p>
+              <p class="text-[10px] text-slate-400 font-black uppercase tracking-[0.2em] max-w-[250px] mx-auto leading-relaxed">
+                Note: If this is your first time, please check your inbox to confirm the form.
+              </p>
+            </div>
+
+            <div id="form-error" class="hidden bg-red-50 border border-red-100 p-4 rounded-xl text-center mb-6">
+               <p class="text-red-500 text-xs font-bold uppercase tracking-wider">Something went wrong.</p>
+               <p class="text-[10px] text-red-400 mt-1">Please try again or email me directly.</p>
+            </div>
+
+            <form id="contact-form" action="https://formspree.io/abdullahjavaid315@gmail.com" method="POST" class="space-y-8">
+              <div class="space-y-3">
+                <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest ml-1">Full Name</label>
+                <input required name="name" type="text" placeholder="Your Name" class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-6 py-4 focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-500 outline-none transition-all placeholder:text-slate-300 font-medium text-slate-800" />
+              </div>
+              <div class="space-y-3">
+                <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest ml-1">Email Address</label>
+                <input required name="email" type="email" placeholder="email@example.com" class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-6 py-4 focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-500 outline-none transition-all placeholder:text-slate-300 font-medium text-slate-800" />
+              </div>
+              <div class="space-y-3">
+                <label class="text-[10px] font-black text-slate-400 uppercase tracking-widest ml-1">Message</label>
+                <textarea required name="message" rows="5" placeholder="How can I help you?" class="w-full bg-slate-50 border border-slate-200 rounded-2xl px-6 py-4 focus:ring-4 focus:ring-emerald-500/10 focus:border-emerald-500 outline-none transition-all resize-none placeholder:text-slate-300 font-medium text-slate-800"></textarea>
+              </div>
+              
+              <button id="submit-btn" type="submit" class="w-full py-5 rounded-2xl font-bold text-white transition-all shadow-xl active:scale-[0.98] uppercase tracking-[0.2em] text-[11px] flex items-center justify-center gap-3 bg-[#020617] hover:bg-emerald-600 shadow-emerald-500/10">
+                Send Message
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-[#020617] py-16 text-slate-500 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-6">
+      <div class="flex flex-col md:flex-row justify-between items-center gap-10">
+        <div class="flex flex-col items-center md:items-start">
+           <div class="text-white font-black tracking-tighter text-xl mb-4">
+             ABDULLAH <span class="text-emerald-500">JAVAID</span>
+           </div>
+           <p class="text-xs uppercase tracking-[0.3em] font-black text-slate-600">Laravel Systems Developer</p>
+        </div>
+        
+        <div class="flex flex-col md:flex-row items-center gap-10 md:gap-20">
+          <div class="flex flex-col items-center md:items-start">
+             <p class="text-[10px] uppercase tracking-widest font-black text-slate-700 mb-4">Navigation</p>
+             <div class="flex gap-6">
+               <a href="#home" class="text-xs font-bold hover:text-emerald-500 transition-colors uppercase tracking-widest">Home</a>
+               <a href="#about" class="text-xs font-bold hover:text-emerald-500 transition-colors uppercase tracking-widest">About</a>
+               <a href="#experience" class="text-xs font-bold hover:text-emerald-500 transition-colors uppercase tracking-widest">Work</a>
+             </div>
+          </div>
+          <div class="flex flex-col items-center md:items-start">
+             <p class="text-[10px] uppercase tracking-widest font-black text-slate-700 mb-4">Legal</p>
+             <p class="text-xs font-bold uppercase tracking-widest">© <span id="year"></span> All Rights Reserved</p>
+          </div>
+        </div>
+      </div>
+      
+      <div class="mt-16 pt-10 border-t border-white/5 text-center">
+        <p class="text-[9px] font-black uppercase tracking-[0.5em] opacity-30">Built with Laravel • React • Tailwind</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // 1. Preloader
+    window.addEventListener('load', () => {
+      const loader = document.getElementById('preloader');
+      setTimeout(() => loader.classList.add('hide-loader'), 400);
+    });
+
+    // 2. Navbar Scroll Effect
+    const navbar = document.getElementById('navbar');
+    const navTextItems = document.querySelectorAll('.nav-item');
+    const navHomeLink = document.querySelector('.nav-link-home');
+    const hamburgerBtn = document.getElementById('menu-open-btn');
+
+    window.addEventListener('scroll', () => {
+      const isScrolled = window.scrollY > 40;
+      if (isScrolled) {
+        navbar.classList.add('bg-white/80', 'backdrop-blur-xl', 'border-b', 'border-slate-200/60', 'py-4', 'shadow-[0_2px_20px_-5px_rgba(0,0,0,0.05)]');
+        navbar.classList.remove('bg-transparent', 'py-8');
+        
+        // Update text colors
+        navHomeLink.classList.add('text-slate-900');
+        navHomeLink.classList.remove('text-white');
+        
+        navTextItems.forEach(item => {
+          item.classList.add('text-slate-600', 'hover:text-emerald-600');
+          item.classList.remove('text-slate-300', 'hover:text-white', 'hover:bg-white/10');
+          item.classList.add('hover:bg-slate-100');
+        });
+
+        hamburgerBtn.classList.add('text-slate-900');
+        hamburgerBtn.classList.remove('text-white');
+      } else {
+        navbar.classList.remove('bg-white/80', 'backdrop-blur-xl', 'border-b', 'border-slate-200/60', 'py-4', 'shadow-[0_2px_20px_-5px_rgba(0,0,0,0.05)]');
+        navbar.classList.add('bg-transparent', 'py-8');
+        
+        navHomeLink.classList.remove('text-slate-900');
+        navHomeLink.classList.add('text-white');
+        
+        navTextItems.forEach(item => {
+          item.classList.remove('text-slate-600', 'hover:text-emerald-600', 'hover:bg-slate-100');
+          item.classList.add('text-slate-300', 'hover:text-white', 'hover:bg-white/10');
+        });
+
+        hamburgerBtn.classList.remove('text-slate-900');
+        hamburgerBtn.classList.add('text-white');
+      }
+    });
+
+    // 3. Mobile Menu
+    const menuOpenBtn = document.getElementById('menu-open-btn');
+    const menuCloseBtn = document.getElementById('menu-close-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+    const mobileMenuFooter = document.getElementById('mobile-menu-footer');
+
+    const openMenu = () => {
+      mobileMenu.classList.remove('-translate-y-full');
+      mobileMenu.classList.add('translate-y-0');
+      document.body.style.overflow = 'hidden';
+      
+      // Animate items
+      mobileNavLinks.forEach((link, index) => {
+        // Reset state for animation
+        link.classList.remove('translate-y-0', 'opacity-100');
+        link.classList.add('translate-y-10', 'opacity-0');
+        
+        // Trigger animation
+        setTimeout(() => {
+          link.classList.remove('translate-y-10', 'opacity-0');
+          link.classList.add('translate-y-0', 'opacity-100');
+        }, 100 + (index * 100)); // Delay logic
+      });
+
+      mobileMenuFooter.classList.remove('translate-y-0', 'opacity-100');
+      mobileMenuFooter.classList.add('translate-y-10', 'opacity-0');
+      setTimeout(() => {
+        mobileMenuFooter.classList.remove('translate-y-10', 'opacity-0');
+        mobileMenuFooter.classList.add('translate-y-0', 'opacity-100');
+      }, 500);
+    };
+
+    const closeMenu = () => {
+      mobileMenu.classList.remove('translate-y-0');
+      mobileMenu.classList.add('-translate-y-full');
+      document.body.style.overflow = 'unset';
+    };
+
+    menuOpenBtn.addEventListener('click', openMenu);
+    menuCloseBtn.addEventListener('click', closeMenu);
+
+    // Close menu when clicking links
+    mobileNavLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        closeMenu();
+      });
+    });
+
+    // 4. Reveal Animation
+    const observerOptions = {
+      threshold: 0.1
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('active');
+        }
+      });
+    }, observerOptions);
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // 5. Contact Form Handling
+    const form = document.getElementById('contact-form');
+    const formSuccess = document.getElementById('form-success');
+    const formError = document.getElementById('form-error');
+    const submitBtn = document.getElementById('submit-btn');
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const originalBtnContent = submitBtn.innerHTML;
+
+      // Loading state
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = '<div class="w-4 h-4 border-2 border-white/30 border-t-white rounded-full animate-spin"></div> Sending...';
+      submitBtn.classList.replace('bg-[#020617]', 'bg-slate-400');
+      submitBtn.classList.remove('hover:bg-emerald-600', 'shadow-emerald-500/10');
+
+      try {
+        const response = await fetch(form.action, {
+          method: 'POST',
+          body: formData,
+          headers: {
+            'Accept': 'application/json'
+          }
+        });
+
+        if (response.ok) {
+          form.style.display = 'none';
+          formSuccess.classList.remove('hidden');
+          form.reset();
+        } else {
+          formError.classList.remove('hidden');
+          setTimeout(() => formError.classList.add('hidden'), 5000);
+        }
+      } catch (error) {
+        formError.classList.remove('hidden');
+        setTimeout(() => formError.classList.add('hidden'), 5000);
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnContent;
+        submitBtn.classList.replace('bg-slate-400', 'bg-[#020617]');
+        submitBtn.classList.add('hover:bg-emerald-600', 'shadow-emerald-500/10');
+      }
+    });
+
+    // 6. Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
