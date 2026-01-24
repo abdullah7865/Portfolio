@@ -12,6 +12,7 @@ body {
   background-attachment: fixed;
   background-color: #0a0e27;
   color: #e0e7ff;
+  scroll-padding-top: 100px;
 }
 h1, h2, h3, .heading-font {
   font-family: 'Space Grotesk', sans-serif;
