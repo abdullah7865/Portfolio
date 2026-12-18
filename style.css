@@ -101,3 +101,8 @@ footer{color:#e3e8ed}
 footer p,footer small{color:#d1dae1}
 .about{background:#edf0f2}
 .expertise{background:#edf0f2}
+
+/* Ensure every hero headline line is high-contrast on the dark image */
+.hero h1{color:#f7f8f7}
+.hero h1 span{color:#dce5eb}
+.hero h1 i{color:#c6d9e9}
