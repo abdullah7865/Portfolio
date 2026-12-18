@@ -19,3 +19,52 @@ footer{display:flex;align-items:center;justify-content:space-between;padding:25p
 .hero-inner{width:min(1220px,87vw)}
 .hero-index{right:0}
 @media(max-width:760px){.hero{background-position:58% center}.hero:before{background:linear-gradient(90deg,rgba(10,12,10,.86),rgba(10,12,10,.55)),linear-gradient(0deg,rgba(10,12,10,.3),transparent)}}
+
+/* Refined professional palette: ivory, navy and muted blue */
+:root{--bg:#f4f3ef;--surface:#ffffff;--ink:#172536;--muted:#697783;--line:rgba(23,37,54,.15);--accent:#6686a7}
+body{background:#f4f3ef;color:#172536}
+.topbar{border-color:rgba(255,255,255,.25)}
+.brand span{color:#a9c1d6}
+nav{color:#eef2f4}
+nav a:hover{color:#c0d5e7}
+.nav-contact{border-color:rgba(255,255,255,.38)}
+.nav-contact span{color:#c0d5e7}
+.hero{background-color:#192433}
+.hero:before{background:linear-gradient(90deg,rgba(13,25,39,.88) 0%,rgba(13,25,39,.72) 46%,rgba(13,25,39,.30) 100%),linear-gradient(0deg,rgba(13,25,39,.38),transparent 42%)}
+.hero:after{opacity:.18}
+.eyebrow{color:#e1e7ec}
+.pulse{background:#b9d0e4;box-shadow:0 0 13px #b9d0e4}
+h1 i,.contact h2 i{color:#c0d5e7}
+.hero-bottom p{color:#d0d8de}
+.round-link b{color:#c0d5e7}
+.ticker{background:#192536;color:#e7ebef;border-color:rgba(255,255,255,.14)}
+.ticker span{color:#a9c1d6}
+.section{background:#f4f3ef;color:#172536;border-color:rgba(23,37,54,.15)}
+.about{background:#e9edf0;color:#172536}
+.about .section-label{color:#657581}
+.about .kicker,.kicker{color:#587896}
+.about h2 span,.section h2 span{color:#7c8993}
+.about-columns p{color:#4d5b67}
+.statline{border-color:#c8d0d6}
+.statline strong span{color:#6686a7}
+.statline small{color:#667581}
+.job{border-color:rgba(23,37,54,.15)}
+.job-date,.section-label{color:#71808b}
+.company{color:#587896}
+.company span,.education-list p{color:#6e7a84}
+.job>div>p:not(.company),.expert-grid p{color:#586671}
+.tags span{border-color:rgba(23,37,54,.18);color:#425363}
+.expertise{background:#e9edf0;color:#172536}
+.expert-grid{border-color:rgba(23,37,54,.15)}
+.expert-grid>div{border-color:rgba(23,37,54,.15)}
+.expert-grid small,.education-list span{color:#587896}
+.education-list{border-color:rgba(23,37,54,.15)}
+.education-list>div{border-color:rgba(23,37,54,.15)}
+.contact{background:#20364d;color:#f5f6f6}
+.contact .kicker{color:#b7cadd}
+.contact h2 i{color:#c5d7e5}
+.contact-link{border-color:rgba(255,255,255,.35)}
+.contact-meta{border-color:rgba(255,255,255,.25);color:#c7d2dc}
+footer{background:#172536;color:#c7d0d8}
+footer .brand span{color:#a9c1d6}
+@media(max-width:760px){nav{background:#172536;border-color:rgba(255,255,255,.18)}}
