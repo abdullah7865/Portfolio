@@ -202,3 +202,12 @@ a:focus-visible,button:focus-visible{outline-color:#c5674d}
 .menu-toggle{transition:transform .25s ease,color .25s ease}
 .menu-toggle:hover{transform:rotate(90deg);color:#e7a083}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}.reveal-ready{opacity:1;transform:none}}
+
+/* Keep the navbar monogram legible over the hero photograph */
+.topbar > .brand{
+  color:#fffaf4;
+  position:relative;
+  z-index:6;
+  text-shadow:0 1px 8px rgba(10,20,18,.55);
+}
+.topbar > .brand span{color:#efb59b}
