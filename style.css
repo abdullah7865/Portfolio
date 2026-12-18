@@ -68,3 +68,36 @@ h1 i,.contact h2 i{color:#c0d5e7}
 footer{background:#172536;color:#c7d0d8}
 footer .brand span{color:#a9c1d6}
 @media(max-width:760px){nav{background:#172536;border-color:rgba(255,255,255,.18)}}
+
+/* Readability correction: stronger text contrast across every section */
+body{color:#142437}
+.section{color:#142437}
+.section h2,.about h2{color:#142437}
+.section h2 span,.about h2 span{color:#344b60}
+.about .section-label,.section-label{color:#40576a}
+.kicker{color:#365f83}
+.about .kicker{color:#365f83}
+.about-columns p{color:#334554}
+.statline small{color:#405263}
+.job-date,.expert-grid small,.education-list span{color:#365f83}
+.job h3,.expert-grid h3,.education-list h3{color:#142437}
+.company{color:#365f83}
+.company span,.education-list p{color:#4d5b68}
+.job>div>p:not(.company),.expert-grid p{color:#354654}
+.tags span{color:#293c4c;border-color:rgba(20,36,55,.28)}
+.hero h1 span{color:#f1f4f6}
+.hero .eyebrow{color:#f1f4f6}
+.hero-bottom p{color:#f0f2f3}
+.hero-index{color:#e0e5e9}
+.round-link{color:#f5f6f6;border-color:rgba(255,255,255,.48)}
+.contact{background:#1c3146;color:#fff}
+.contact .kicker{color:#d6e4f0}
+.contact h2{color:#fff}
+.contact h2 i{color:#c6d9e9}
+.contact-link{color:#fff;border-color:rgba(255,255,255,.55)}
+.contact-meta{color:#e1e8ee;border-color:rgba(255,255,255,.4)}
+.ticker{color:#f4f6f8}
+footer{color:#e3e8ed}
+footer p,footer small{color:#d1dae1}
+.about{background:#edf0f2}
+.expertise{background:#edf0f2}
